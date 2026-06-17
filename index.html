@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRECE - Centro Regional de Educación</title>
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="header">
+    <nav class="navbar container" aria-label="Navegación principal">
+      <a class="brand" href="index.html">
+        <img src="img/logo.png" alt="Logotipo del CRECE" />
+        CRECE
+      </a>
+      <div class="nav-links">
+        <a href="index.html">Inicio</a>
+        <a href="historia.html">Historia</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="galeria.html">Galería</a>
+        <a href="guiones.html">Guiones</a>
+        <a href="asistencia.html">Asistencia</a>
+        <a href="experiencias.html">Experiencias</a>
+        <a href="contacto.html">Contacto</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <div class="hero-text">
+        <p class="eyebrow">Proyecto de Aprendizaje y Servicio</p>
+        <h1 class="hero-title">CRECE: Educación y tecnología para 5° y 6° grado</h1>
+        <p class="hero-subtitle">Alumnos de 3° BTI enseñaron Scratch a estudiantes de primaria en un proyecto institucional de innovación educativa.</p>
+        <p><a class="btn" href="contacto.html">Contáctanos</a></p>
+      </div>
+      <div class="hero-image">
+        <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1200&q=80"
+          alt="Estudiantes trabajando con Scratch"
+          onerror="this.onerror=null;this.src='img/banner.png';"
+        />
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="highlight-grid">
+        <article class="info-card">
+          <strong>80+ alumnos</strong>
+          <span>Participaron en la experiencia como estudiantes y mentores.</span>
+        </article>
+        <article class="info-card">
+          <strong>5° y 6° grado</strong>
+          <span>Grados de primaria involucrados en la enseñanza de Scratch.</span>
+        </article>
+        <article class="info-card">
+          <strong>20 proyecciones</strong>
+          <span>Clases presenciales y actividades de planificación durante abril de 2026.</span>
+        </article>
+        <article class="info-card">
+          <strong>CTIC y aprendizaje</strong>
+          <span>Proyecto que refuerza competencias digitales y trabajo colaborativo.</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Codifica tu mundo</h2>
+      <p>Proyecto de Aprendizaje-Servicio del 3° BTI en CRECE para enseñar Scratch a alumnos de 5° y 6° grado, desarrollar pensamiento computacional y fomentar habilidades tecnológicas.</p>
+      <div class="grid-2">
+        <article class="project-card">
+          <h3>Responsables</h3>
+          <p>Alumnos del 3° BTI, con la dirección de Lic. Mirle Araujo y la coordinación del Ing. Carlos Giménez.</p>
+        </article>
+        <article class="project-card">
+          <h3>Destinatarios</h3>
+          <p>Estudiantes de 5° y 6° grado del CRECE, con actividades introductorias para 5° y proyectos más complejos para 6°.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>¿Qué muestra este sitio?</h2>
+      <div class="grid-2">
+        <article class="project-card">
+          <h3>Proyectos Scratch</h3>
+          <p>Catálogo de trabajos desarrollados por los estudiantes con documentación y PDF descargable.</p>
+        </article>
+        <article class="project-card">
+          <h3>Galería y testimonios</h3>
+          <p>Imágenes del proceso, reflexiones de los alumnos de 3° BTI y registros del trabajo en clase.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section container">
+      <h2>Alumnos destacados</h2>
+      <div class="grid-cards">
+        <article class="testimonial-card">
+          <h3>María López</h3>
+          <span class="badge">3° BTI</span>
+          <p>“Fue emocionante enseñar Scratch y ver cómo los chicos transformaron sus ideas en proyectos interactivos.”</p>
+        </article>
+        <article class="testimonial-card">
+          <h3>Santiago Pérez</h3>
+          <span class="badge">3° BTI</span>
+          <p>“Aprendimos a trabajar en equipo y crear actividades que motivaron a los alumnos de primaria.”</p>
+        </article>
+        <article class="testimonial-card">
+          <h3>Camila Torres</h3>
+          <span class="badge">3° BTI</span>
+          <p>“Este proyecto fortaleció nuestras habilidades en programación y comunicación con los estudiantes.”</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <div id="footer-container" class="footer"></div>
+
+  <div class="modal" id="modal" aria-hidden="true" role="dialog" aria-modal="true">
+    <div class="modal-content">
+      <div class="modal-header">
+        <button id="modal-close" aria-label="Cerrar ventana">×</button>
+      </div>
+      <div class="modal-body" id="modal-body"></div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
